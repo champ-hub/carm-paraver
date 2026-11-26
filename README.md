@@ -1,4 +1,6 @@
 # CARM-Paraver GUI
+> **⚠️ Read-only archive:** This repository is no longer maintained. All functionality now lives in the [main CARM Tool](https://github.com/champ-hub/carm-roofline).
+
 
 This GUI allows the analysis of [Paraver](https://tools.bsc.es/paraver) traces on the Cache-Aware Roofline Model (CARM) for floating-point operations. It can be launched from the Paraver interface and send labeled events back to Paraver for visualization.
 
